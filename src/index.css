@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Brand colours become Tailwind classes automatically:
+   bg-brand, text-navy, bg-mint, border-gold, bg-forest ... */
+@theme {
+  --color-brand: #006400;
+  --color-forest: #08320a;
+  --color-gold: #d9991e;
+  --color-mint: #e9f2ed;
+  --color-navy: #18334b;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--color-navy);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Clear keyboard focus ring for accessibility */
+:focus-visible {
+  outline: 3px solid var(--color-gold);
+  outline-offset: 2px;
+}
