@@ -15,7 +15,7 @@ const siteConfig = {
     "Hello, I would like to learn more about Trestle and the small-business support pilot.",
 
   // [TO CONFIRM] leave empty until supplied/approved
-  youtubeVideoUrl: "", // existing project video
+  youtubeVideoUrl: "https://youtube.com/shorts/Csk8nyjxM_I?feature=share", // existing project video
   interestFormUrl: "", // do NOT fill until privacy notice + consent wording approved
   projectSummaryPdfUrl: "",
   budgetSummaryPdfUrl: "",
