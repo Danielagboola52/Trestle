@@ -20,12 +20,12 @@ const siteConfig = {
   projectSummaryPdfUrl: "",
   budgetSummaryPdfUrl: "",
 
-  // Privacy notice. [TO CONFIRM] Fill these ONLY after the notice is approved.
-  // While any of the three below is empty, the privacy page stays hidden.
-  dataControllerName: "", // [TO CONFIRM] full legal name of the responsible person or organisation
-  retentionText: "", // [TO CONFIRM] e.g. how long form responses are kept, in simple words
-  privacyEffectiveDate: "", // [TO CONFIRM] e.g. "15 January 2027"
-  privacyLastUpdated: "", // [TO CONFIRM]
+  // Privacy notice
+  dataControllerName: "Amarachi Grace and Daniel Agboola", // [TO CONFIRM] full legal names, and whether AMS has approved this
+  retentionText:
+    "If you submit the interest form, we keep your answers for 3 months after you submit it. After that, we delete them, unless you have taken part in the pilot and we have told you how long we will keep your information.", // [TO CONFIRM] what happens to people who join the pilot
+  privacyEffectiveDate: "14 December 2026", // [TO CONFIRM] use the date you publish
+  privacyLastUpdated: "",
   privacyVersion: "1.0",
 
   social: {
