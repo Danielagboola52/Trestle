@@ -16,7 +16,7 @@ const siteConfig = {
 
   // [TO CONFIRM] leave empty until supplied/approved
   youtubeVideoUrl: "https://youtube.com/shorts/Csk8nyjxM_I?feature=share",
-  interestFormUrl: "https://www.facebook.com/profile.php?id=61597202836365",
+  interestFormUrl: "", // do NOT fill until privacy notice + consent wording approved (Google Form link only)
   projectSummaryPdfUrl: "",
   budgetSummaryPdfUrl: "",
 
@@ -29,8 +29,8 @@ const siteConfig = {
   privacyVersion: "1.0",
 
   social: {
-    linkedin: "https://www.linkedin.com/company/trestle2026/", // [TO CONFIRM]
-    facebook: "https://www.facebook.com/profile.php?id=61597202836365", // [TO CONFIRM]
+    linkedin: "https://www.linkedin.com/company/trestle2026/",
+    facebook: "https://www.facebook.com/profile.php?id=61597202836365",
   },
 };
 
