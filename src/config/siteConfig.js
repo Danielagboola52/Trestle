@@ -15,16 +15,31 @@ const siteConfig = {
     "Hello, I would like to learn more about Trestle and the small-business support pilot.",
 
   // [TO CONFIRM] leave empty until supplied/approved
-  youtubeVideoUrl: "https://youtube.com/shorts/Csk8nyjxM_I?feature=share", // existing project video
-  interestFormUrl: "", // do NOT fill until privacy notice + consent wording approved
+  youtubeVideoUrl: "https://youtube.com/shorts/Csk8nyjxM_I?feature=share",
+  interestFormUrl: "https://www.facebook.com/profile.php?id=61597202836365",
   projectSummaryPdfUrl: "",
   budgetSummaryPdfUrl: "",
 
+  // Privacy notice. [TO CONFIRM] Fill these ONLY after the notice is approved.
+  // While any of the three below is empty, the privacy page stays hidden.
+  dataControllerName: "", // [TO CONFIRM] full legal name of the responsible person or organisation
+  retentionText: "", // [TO CONFIRM] e.g. how long form responses are kept, in simple words
+  privacyEffectiveDate: "", // [TO CONFIRM] e.g. "15 January 2027"
+  privacyLastUpdated: "", // [TO CONFIRM]
+  privacyVersion: "1.0",
+
   social: {
     linkedin: "https://www.linkedin.com/company/trestle2026/", // [TO CONFIRM]
-    facebook: "", // [TO CONFIRM]
+    facebook: "https://www.facebook.com/profile.php?id=61597202836365", // [TO CONFIRM]
   },
 };
+
+// True only when the privacy details have been supplied and approved.
+export const privacyReady = Boolean(
+  siteConfig.dataControllerName &&
+    siteConfig.retentionText &&
+    siteConfig.privacyEffectiveDate
+);
 
 export const whatsappLink = `https://wa.me/${
   siteConfig.whatsappNumber
