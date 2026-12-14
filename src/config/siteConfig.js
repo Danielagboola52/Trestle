@@ -21,7 +21,7 @@ const siteConfig = {
   budgetSummaryPdfUrl: "",
 
   social: {
-    linkedin: "", // [TO CONFIRM]
+    linkedin: "https://www.linkedin.com/company/trestle2026/", // [TO CONFIRM]
     facebook: "", // [TO CONFIRM]
   },
 };
