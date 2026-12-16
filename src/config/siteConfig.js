@@ -16,7 +16,8 @@ const siteConfig = {
 
   // [TO CONFIRM] leave empty until supplied/approved
   youtubeVideoUrl: "https://youtube.com/shorts/Csk8nyjxM_I?feature=share",
-  interestFormUrl: "", // do NOT fill until privacy notice + consent wording approved (Google Form link only)
+  interestFormUrl:
+    "https://docs.google.com/forms/d/e/1FAIpQLSfjgCJMJx66I4iLjqzyXFsYDEgcScppohFwxqXhusTJ_Eg1Yw/viewform", // do NOT fill until privacy notice + consent wording approved (Google Form link only)
   projectSummaryPdfUrl: "",
   budgetSummaryPdfUrl: "",
 
