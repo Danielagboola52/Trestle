@@ -18,7 +18,7 @@ const siteConfig = {
   youtubeVideoUrl: "https://youtube.com/shorts/Csk8nyjxM_I?feature=share",
   interestFormUrl:
     "https://docs.google.com/forms/d/e/1FAIpQLSfjgCJMJx66I4iLjqzyXFsYDEgcScppohFwxqXhusTJ_Eg1Yw/viewform", // do NOT fill until privacy notice + consent wording approved (Google Form link only)
-  projectSummaryPdfUrl: "",
+  projectSummaryPdfUrl: "trestle-project-summary.pdf",
   budgetSummaryPdfUrl: "",
 
   // Privacy notice
