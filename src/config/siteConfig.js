@@ -18,8 +18,8 @@ const siteConfig = {
   youtubeVideoUrl: "https://youtube.com/shorts/Csk8nyjxM_I?feature=share",
   interestFormUrl:
     "https://docs.google.com/forms/d/e/1FAIpQLSfjgCJMJx66I4iLjqzyXFsYDEgcScppohFwxqXhusTJ_Eg1Yw/viewform", // do NOT fill until privacy notice + consent wording approved (Google Form link only)
-  projectSummaryPdfUrl: "trestle-project-summary.pdf",
-  budgetSummaryPdfUrl: "",
+  projectSummaryPdfUrl: "/documents/trestle-project-summary.pdf",
+  budgetSummaryPdfUrl: "/documents/trestle-budget-summary.pdf",
 
   // Privacy notice
   dataControllerName: "Amarachi Grace and Daniel Agboola", // [TO CONFIRM] full legal names, and whether AMS has approved this
